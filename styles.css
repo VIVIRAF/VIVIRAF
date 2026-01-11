@@ -1,0 +1,11 @@
+.carbon-texture {
+    background-color: #101b22;
+    background-image: linear-gradient(45deg, #15222d 25%, transparent 25%),
+                      linear-gradient(-45deg, #15222d 25%, transparent 25%),
+                      linear-gradient(45deg, transparent 75%, #15222d 75%),
+                      linear-gradient(-45deg, transparent 75%, #15222d 75%);
+    background-size: 4px 4px;
+}
+.sidebar-gradient {
+    background: linear-gradient(180deg, rgba(13, 147, 242, 0.1) 0%, rgba(16, 27, 34, 1) 100%);
+}
